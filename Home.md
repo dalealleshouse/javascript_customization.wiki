@@ -72,14 +72,15 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 
 - Other Functions of an Engine
   - Memory Management and Garbage Collection
-    - This only applies to the executed JavaScript code, and the engine itself,
-      not the engine consumer
+    - This applies to the user's JavaScript code, and the engine's own internal
+      structure.
+    - This does NOT apply to the engine's consumer.
   - Built-In APIs & Standard Objects
     - Array, Object, Math, etc...
   - Integration Points
-    - Native function that allows for interop between JS and other low level
-      languages.
-    - Most applications, (e.g. Node, Browsers), provide an external Event Loop
+    - Offers native functions for interoperation between JS and other languages.
+    - In most real-world usage (Node.js, browsers, etc.), an external event
+      loop is provided by the host environment.
 
 ---
 
