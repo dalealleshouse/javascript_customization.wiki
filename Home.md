@@ -48,20 +48,42 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 - It's a formal specification that defines the language's syntax, types, and
   behavior.
 - In short, it's nothing more than a document, ECMA does not produce software.
-- It serves as the primary reference for JavaScript engine implementers to
+- It serves as the primary reference for JavaScript _ENGINE_ implementers to
   ensure consistent behavior.
 
----
+## What's an Engine?
 
-- Standard
-- Engine
+- Popular JS Engines
+
   - V8 - Google
   - SpiderMonkey - Mozilla
   - JavaScriptCore (JSC) - Apple
   - Chakra & ChakraCore - Microsoft
-    - MS moved to V8, but this is still actively developed for some reason...
+    - MS moved to V8, but this is still open source and being maintained.
   - Hermes, QuickJS, Ducktape, JerryScript, and XS - various embedded applications
   - To name only a few
+
+- A JavaScript engine typically handles all aspects of turning raw JavaScript
+  code into something that runs on your machine.
+
+  - Lexing/Tokenisation - Splits text (code) into meaningful tokens
+  - Parsing - Build an AST(Abstract Syntax Tree), or in-memory representation
+    of the code’s syntax and hierarchy
+
+- Other Functions of an Engine
+  - Memory Management and Garbage Collection
+    - This only applies to the executed JavaScript code, and the engine itself,
+      not the engine consumer
+  - Built-In APIs & Standard Objects
+    - Array, Object, Math, etc...
+  - Integration Points
+    - Native function that allows for interop between JS and other low level
+      languages.
+    - Most applications, (e.g. Node, Browsers), provide an external Event Loop
+
+---
+
+- Standard
 
 Text File -> Engine -> Byte Code
 
@@ -72,4 +94,3 @@ blah
 ## Event Loop
 
 blah
-
