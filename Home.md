@@ -90,6 +90,10 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
   - Add `vibetime` global function to the JS language.
   - Interpreted vs. Compiled language
 
+---
+
+Everything below this line is random notes, it must be configured.
+
 ## What's an Event Loop?
 
 - The most common cause of JavaScript developer confusion is asynchrony and
