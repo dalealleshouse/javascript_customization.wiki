@@ -92,7 +92,7 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 
 ---
 
-Everything below this line is random notes, it must be configured.
+Everything below this line is random notes, it must be cleaned up
 
 ## What's an Event Loop?
 
