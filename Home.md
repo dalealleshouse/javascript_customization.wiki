@@ -101,6 +101,7 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 - See `engine_demo` code
   - Add `vibetime` global function to the JS language.
   - Interpreted vs. Compiled language
+  - Hoisting
 
 ## Event Loop Demo
 
