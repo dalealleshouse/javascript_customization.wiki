@@ -94,11 +94,19 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 
 ## Engine Demo
 
+> **⚠️ Warning:**  
+> This project is intended **solely for demonstration purposes** and does
+> **not** constitute production-ready code. ...
+
 - See `engine_demo` code
   - Add `vibetime` global function to the JS language.
   - Interpreted vs. Compiled language
 
 ## Event Loop Demo
+
+> **⚠️ Warning:**  
+> This project is intended **solely for demonstration purposes** and does
+> **not** constitute production-ready code. ...
 
 - See `event_loop_demo` code
   - Create a `setTimeout` function that mimics the browser's behavior
