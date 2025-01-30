@@ -98,6 +98,12 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
   - Add `vibetime` global function to the JS language.
   - Interpreted vs. Compiled language
 
+## Event Loop Demo
+
+- See `event_loop_demo` code
+  - Create a `setTimeout` function that mimics the browser's behavior
+  - Process microtasks in the event loop
+
 ---
 
 Everything below this line is random notes, it must be cleaned up
