@@ -1,5 +1,15 @@
 # What's an Engine?
 
+- A JavaScript engine typically handles all aspects of turning raw JavaScript
+  code into something that runs on your machine.
+
+  - **Lexing/Tokenisation** - Splits text (code) into meaningful tokens
+  - **Parsing** - Build an AST(Abstract Syntax Tree), or in-memory representation
+    of the code’s syntax and hierarchy
+  - **Compilation** - Converts the AST to bytecode (or machine code)
+  - **Execution** - Interpreting or JIT-compiling and executing the bytecode
+    - JIT introduced by V8's TurboFan
+
 - Popular JS Engines
 
   - V8 - Google
@@ -11,16 +21,6 @@
       for new features.
   - Hermes, QuickJS, Ducktape, JerryScript, and XS - various embedded applications
   - To name only a few
-
-- A JavaScript engine typically handles all aspects of turning raw JavaScript
-  code into something that runs on your machine.
-
-  - **Lexing/Tokenisation** - Splits text (code) into meaningful tokens
-  - **Parsing** - Build an AST(Abstract Syntax Tree), or in-memory representation
-    of the code’s syntax and hierarchy
-  - **Compilation** - Converts the AST to bytecode (or machine code)
-  - **Execution** - Interpreting or JIT-compiling and executing the bytecode
-    - JIT introduced by V8's TurboFan
 
 - Other Functions of an Engine
 
