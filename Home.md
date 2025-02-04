@@ -3,6 +3,7 @@
 Everything you've always wanted to know about JavaScript but were afraid to ask.
 
 Get the Code:
+
 ![QR Code](qr.png)
 
 ## Agenda
