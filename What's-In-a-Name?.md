@@ -29,5 +29,5 @@
   - Microsoft created a JavaScript variant called JScript for Internet
     Explorer due to trademark issues around “JavaScript.”
 
-[<-Back](Origin) [Next->](What's-Is-a-Standard%4F)
+[<-Back](Origin) [Next->](What's-a-Standard%4F)
 
