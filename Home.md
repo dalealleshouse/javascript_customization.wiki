@@ -2,9 +2,9 @@
 
 Everything you've always wanted to know about JavaScript but were afraid to ask.
 
-Get the Code:
+Follow Along:
 
-![QR Code](qr.png)
+![QR Code](qr-wiki.png)
 
 ## Agenda
 
