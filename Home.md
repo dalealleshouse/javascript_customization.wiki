@@ -14,4 +14,4 @@ Everything you've always wanted to know about JavaScript but were afraid to ask.
 
 ---
 
-[Next](Origin)
+[Next->](Origin)
