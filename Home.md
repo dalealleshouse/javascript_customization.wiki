@@ -2,6 +2,8 @@
 
 Everything you've always wanted to know about JavaScript but were afraid to ask.
 
+[Next](Origin)
+
 ## Origin
 
 - Created by Brendan Eich at Netscape in 1995
