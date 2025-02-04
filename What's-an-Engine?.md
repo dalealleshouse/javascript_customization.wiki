@@ -20,6 +20,7 @@
     of the code’s syntax and hierarchy
   - **Compilation** - Converts the AST to bytecode (or machine code)
   - **Execution** - Interpreting or JIT-compiling and executing the bytecode
+    - JIT introduced by V8's TurboFan
 
 - Other Functions of an Engine
 
