@@ -1,0 +1,10 @@
+# Engine Demo
+
+> **⚠️ Warning:**  
+> This project is intended **solely for demonstration purposes** and does
+> **not** constitute production-ready code. ...
+
+- See `engine_demo` code
+  - Add `vibetime` global function to the JS language.
+  - Interpreted vs. Compiled language
+  - Hoisting

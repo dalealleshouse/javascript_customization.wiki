@@ -2,18 +2,19 @@
 
 Everything you've always wanted to know about JavaScript but were afraid to ask.
 
+## Agenda
+
+- [Origin](Origin)
+- [What's in a Name?](What's-In-a-Name%3F)
+- [What's a Standard?](What's-a-Standard%3f)
+- [What's an Engine?](What's-an-Engine%3F)
+- [Engine Demo](Engine-Demo)
+  - Interpreting vs Compilation
+  - Hoisting
+
 ---
 
 [Next](Origin)
-
-## What's a Standard?
-
-- Read it yourself: <https://ecma-international.org/publications-and-standards/standards/ecma-262/>
-- It's a formal specification that defines the language's syntax, types, and
-  behavior.
-- In short, it's nothing more than a document, ECMA does not produce software.
-- It serves as the primary reference for JavaScript _ENGINE_ implementers to
-  ensure consistent behavior.
 
 ## What's an Engine?
 
