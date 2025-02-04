@@ -34,9 +34,11 @@
 
 - Macromedia's Flash
   - Failed due to security, performance, and lack of open standards
+  - Decline in Mid 2000s
 - Microsoft's Silverlight
   - Failed because Apple abruptly removed support for the language as a
     competitive tactic.
+  - MS Stopped development in 2012
 
 ---
 
