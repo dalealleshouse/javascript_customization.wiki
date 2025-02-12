@@ -122,5 +122,5 @@ flowchart TB
     C -- No --> E[Return EAGAIN/EWOULDBLOCK]
     D --> F((Return to User Mode))
     E --> F
-    F --> G[Thread continues execution (no sleep)]
+    F --> G[Thread continues execution - no sleep]
 ```
