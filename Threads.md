@@ -116,11 +116,14 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    A[User Thread Calls read in User Mode - Non-blocking FD] --> B((Switch to Kernel Mode))
-    B --> C{Is data ready?}
-    C -- Yes --> D[Copy data to user buffer & return bytes read]
-    C -- No --> E[Return EAGAIN/EWOULDBLOCK]
-    D --> F((Return to User Mode))
-    E --> F
-    F --> G[Thread continues execution - no sleep]
+    A[Thread calls read()\non a non-blocking FD] --> B((Kernel Mode))
+    B --> C{Data ready?}
+    C -- Yes --> D[Copy data to buffer,\nreturn bytes read]
+    C -- No --> E[Return EAGAIN/\nEWOULDBLOCK]
+    D --> F((User Mode: got data))
+    E --> F((User Mode: no data yet))
+    F --> G[Thread does other work\nor checks readiness\n(e.g., poll/epoll)]
+    G --> H{OS signals\ndata arrival?}
+    H -- Yes --> A
+    H -- No --> G
 ```
