@@ -1,4 +1,4 @@
-# Engine Demo
+# Event Loop Demo
 
 > **⚠️ Warning:**  
 > This project is intended **solely for demonstration purposes** and does
@@ -9,9 +9,8 @@ Get the Code:
 ![QR Code](qr.png)
 
 - See `event_loop_demo` code
-  - `setTimeout`
-  - `Promise`
-  - `async` `await`
+  - Create a `setTimeout` function that mimics the browser's behavior
+  - Process microtasks in the event loop
 
 ---
 
