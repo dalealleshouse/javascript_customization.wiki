@@ -10,14 +10,14 @@ Follow Along:
 
 - [Preliminary Concepts](Preliminary-Concepts)
   - Processes, Threads, and IO Requests
+  - Concurrency
+    - Asynchrony
+    - Multi-Threading
+      - Amdahl's law
 - Two Types of Load
   - IO Bound
   - CPU Bound
     - NEVER execute CPU bound work on a web server
-- Concurrency
-  - Asynchrony
-  - Multi-Threading
-    - Amdahl's law
 - Performance Optimization
   - Benchmarks
   - Metrics
