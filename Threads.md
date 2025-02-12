@@ -70,13 +70,13 @@ meantime.
 
 ```mermaid
 flowchart TB
-    A[User Thread Calls read() in User Mode] --> B((Switch to Kernel Mode))
+    A[User Thread Calls read in User Mode] --> B((Switch to Kernel Mode))
     B --> C{Is data ready?}
     C -- Yes --> D[Copy data to user buffer]
     C -- No --> E[Put user thread to sleep]
     E --> F[Wait for I/O completion interrupt]
     F --> D
-    D --> G((Return from read()\nto in User Mode))
+    D --> G((Return from read in User Mode))
     G --> H[Thread continues execution]
 ```
 
