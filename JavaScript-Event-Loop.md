@@ -1,4 +1,4 @@
-```
+`
 flowchart TB
     subgraph EVENT_LOOP[Event Loop Cycle]
     direction TB
@@ -9,4 +9,4 @@ flowchart TB
         E --> A[Loop back and repeat]
         D --> A
     end
-```
+`
