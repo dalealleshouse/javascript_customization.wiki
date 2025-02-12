@@ -11,5 +11,4 @@
 
 ## Part 2
 
-- Coming Soon
-
+- [Home](Part-2-Home)
