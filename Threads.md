@@ -116,7 +116,7 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    A[Thread calls read()\non a non-blocking FD] --> B((Kernel Mode))
+    A[Thread calls read\non a non-blocking FD] --> B((Kernel Mode))
     B --> C{Data ready?}
     C -- Yes --> D[Copy data to buffer,\nreturn bytes read]
     C -- No --> E[Return EAGAIN/\nEWOULDBLOCK]
