@@ -122,7 +122,7 @@ flowchart TB
     C -- No --> E[Return EAGAIN/\nEWOULDBLOCK]
     D --> F((User Mode: got data))
     E --> F((User Mode: no data yet))
-    F --> G[Thread does other work\nor checks readiness\n(e.g., poll/epoll)]
+    F --> G[Thread does other work\nor checks readiness\n-e.g., poll/epoll]
     G --> H{OS signals\ndata arrival?}
     H -- Yes --> A
     H -- No --> G
