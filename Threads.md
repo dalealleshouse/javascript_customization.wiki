@@ -116,9 +116,9 @@ flowchart TB
 
 ```mermaid
 flowchart TB
-    A[User Thread Calls <br> read() in User Mode <br>(Non-blocking FD)] --> B((Switch to Kernel Mode))
+    A[User Thread Calls read in User Mode <br>(Non-blocking FD)] --> B((Switch to Kernel Mode))
     B --> C{Is data ready?}
-    C -- Yes --> D[Copy data to user buffer <br> & return bytes read]
+    C -- Yes --> D[Copy data to user buffer & return bytes read]
     C -- No --> E[Return EAGAIN/<br>EWOULDBLOCK]
     D --> F((Return to User Mode))
     E --> F
