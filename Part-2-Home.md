@@ -9,7 +9,7 @@ Follow Along:
 ## Agenda
 
 - Preliminary Concepts
-  - Processes and Threads
+  - [Processes and Threads](Threads)
   - IO Requests
   - Two Types of Load
     - IO Bound
@@ -25,7 +25,12 @@ Follow Along:
 - [JavaScript Event Loop](JavaScript-Event-Loop)
   - Asynchrony optimized for IO Bound Loads
 - [Event Loop Demo](Event-Loop-Demo)
+  - Implement an event loop on top of QuickJS
+    - Create a `setTimeout` function
+    - Process microtasks in the event loop
+  - Promises
+  - `async`/`await`
 
 ---
 
-[Next->](Origin)
+[Next->](Threads)

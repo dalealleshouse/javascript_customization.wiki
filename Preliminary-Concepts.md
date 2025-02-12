@@ -1,32 +1,14 @@
 # Preliminary Concepts
 
-- Process
-
-  - **Definition**: A **process** is an instance of a running program. Each
-    process has its own **memory space**, system resources (file descriptors,
-    sockets, etc.), and at least one thread of execution.
-  - **Isolation**: Processes are isolated from each other at the operating
-    system level, which helps with security and stability.
-  - **Communication**: Inter-process communication (IPC) mechanisms (pipes,
-    sockets, shared memory, etc.) are typically used when processes need to
-    coordinate or exchange data.
-
-- Thread
-
-  - **Definition**: A **thread** is a sequence of executable instructions within
-    a process. Multiple threads can run concurrently within the same process,
-    sharing the same **memory** and resources.
-  - **Lightweight**: Threads are often called “lightweight processes” because
-    creating/terminating threads is usually cheaper than full processes.
-  - **Shared Memory**: Since all threads in a process share the same address
-    space, they can directly access the same data. This can improve performance
-    but also introduces the possibility of **race conditions** and the need for
-    synchronization (locks, atomics, etc.).
-
 - **Parallelism**: Execution of multiple tasks at the same time on separate CPU
   cores.
 - **Concurrency**: Structuring a program to handle multiple tasks that can make
   progress in overlapping time periods, but not necessarily simultaneously.
+
+- Concurrency is the umbrella term.
+  - Multithreading and asynchrony are techniques to achieve concurrency.
+  - Parallelism is concurrency taken one step further: tasks truly run at the
+    same time on multiple cores.
 
 ---
 
