@@ -1,14 +1,18 @@
 # Preliminary Concepts
 
-- Processes: An instance of a running program, isolated memory space.
-- Threads: Lightweight concurrency within a process, share memory, can run truly
-  parallel.
-- I/O Request: When a thread needs data from an external resource (disk, network,
-etc.), it issues an I/O request. The OS will pause that thread until the data is
-available, then resume it — freeing the CPU to handle other tasks in the
-meantime.
+- Process
+  - An instance of a running program, isolated memory space.
+- Thread
+  - Lightweight concurrency within a process, share memory, can run truly
+    parallel.
+- I/O Request
+  - A call for data from an external resource (disk, network, etc.).
 
 ---
+
+In **blocking** mode, the thread is paused until data arrives; in
+**non-blocking** mode, the call returns immediately if no data is ready, letting
+the thread continue other work.
 
 ## Process
 
@@ -32,18 +36,6 @@ meantime.
   space, they can directly access the same data. This can improve performance
   but also introduces the possibility of **race conditions** and the need for
   synchronization (locks, atomics, etc.).
-
-## Takeaway
-
-- A single process can have Many Threads
-
-Processes: “An instance of a running program, isolated memory space.”
-Threads: “Lightweight concurrency within a process, share memory, can run truly parallel.”
-
-I/O Request: When a thread needs data from an external resource (disk, network,
-etc.), it issues an I/O request. The OS will pause that thread until the data is
-available, then resume it — freeing the CPU to handle other tasks in the
-meantime.
 
 - Blocking IO Call
 
