@@ -8,17 +8,16 @@ Follow Along:
 
 ## Agenda
 
-- Preliminary Concepts
-  - [Processes and Threads](Threads)
-  - IO Requests
-  - Two Types of Load
-    - IO Bound
-    - CPU Bound
-      - NEVER execute CPU bound work on a web server
-  - Concurrency
-    - Asynchrony
-    - Multi-Threading
-      - Amdahl's law
+- [Preliminary Concepts](Preliminary-Concepts)
+  - Processes, Threads, and IO Requests
+- Two Types of Load
+  - IO Bound
+  - CPU Bound
+    - NEVER execute CPU bound work on a web server
+- Concurrency
+  - Asynchrony
+  - Multi-Threading
+    - Amdahl's law
 - Performance Optimization
   - Benchmarks
   - Metrics
