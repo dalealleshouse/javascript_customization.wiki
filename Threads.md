@@ -76,7 +76,7 @@ flowchart TB
     C -- No --> E[Put user thread to sleep]
     E --> F[Wait for I/O completion interrupt]
     F --> D
-    D --> G((Return from read() <br> in User Mode))
+    D --> G((Return from read()\nto in User Mode))
     G --> H[Thread continues execution]
 ```
 
