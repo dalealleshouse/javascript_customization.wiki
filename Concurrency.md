@@ -4,18 +4,11 @@ Handling multiple tasks in overlapping time periods, not necessarily at the
 exact same moment.
 
 - Synchronous
+
   - Execution in a strict step-by-step fashion, where each operation must finish
     before the next begins. In a synchronous flow, the caller typically waits for
     a function to return before moving on.
-- Latency
-  - The time (delay) it takes for a single operation or request to complete,
-    measured from the moment it’s initiated until the result is returned. Low
-    latency means quick responses for individual tasks, whereas high latency
-    indicates slower response times.
-- Throughput
 
-  - The volume of work a system can handle over a given time (e.g., requests per
-    second, tasks completed per minute).
   - Types of concurrency
 
     - Multithreading - Using multiple threads within one or more processes,
@@ -46,29 +39,6 @@ exact same moment.
 In **blocking** mode, the thread is paused until data arrives; in
 **non-blocking** mode, the call returns immediately if no data is ready, letting
 the thread continue other work.
-
-## Process
-
-- **Definition**: A **process** is an instance of a running program. Each
-  process has its own **memory space**, system resources (file descriptors,
-  sockets, etc.), and at least one thread of execution.
-- **Isolation**: Processes are isolated from each other at the operating
-  system level, which helps with security and stability.
-- **Communication**: Inter-process communication (IPC) mechanisms (pipes,
-  sockets, shared memory, etc.) are typically used when processes need to
-  coordinate or exchange data.
-
-## Thread
-
-- **Definition**: A **thread** is a sequence of executable instructions within
-  a process. Multiple threads can run concurrently within the same process,
-  sharing the same **memory** and resources.
-- **Lightweight**: Threads are often called “lightweight processes” because
-  creating/terminating threads is usually cheaper than full processes.
-- **Shared Memory**: Since all threads in a process share the same address
-  space, they can directly access the same data. This can improve performance
-  but also introduces the possibility of **race conditions** and the need for
-  synchronization (locks, atomics, etc.).
 
 - Blocking IO Call
 
