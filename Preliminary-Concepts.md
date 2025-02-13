@@ -7,6 +7,22 @@
     parallel.
 - I/O Request
   - A call for data from an external resource (disk, network, etc.).
+- Concurrency
+
+  - Handling multiple tasks in overlapping time periods, not necessarily at the
+    exact same moment.
+  - Types of concurrency
+
+    - Multithreading - Using multiple threads within one or more processes,
+      allowing tasks to run in truly parallel on multicore systems or be
+      time-sliced on a single core.
+    - Asynchrony - A concurrency technique allowing tasks to proceed without
+      blocking on slow operations. The thread (or threads) can do other work while
+      the system notifies them when I/O or external processes complete.
+
+- **Parallelism**
+  - Running multiple tasks or threads **simultaneously** across multiple CPU
+    cores, achieving true parallel execution.
 
 ---
 
