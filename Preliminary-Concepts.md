@@ -7,10 +7,25 @@
     parallel.
 - I/O Request
   - A call for data from an external resource (disk, network, etc.).
-- Concurrency
 
+---
+
+- Concurrency
   - Handling multiple tasks in overlapping time periods, not necessarily at the
     exact same moment.
+- Synchronous
+  - Execution in a strict step-by-step fashion, where each operation must finish
+    before the next begins. In a synchronous flow, the caller typically waits for
+    a function to return before moving on.
+- Latency
+  - The time (delay) it takes for a single operation or request to complete,
+    measured from the moment it’s initiated until the result is returned. Low
+    latency means quick responses for individual tasks, whereas high latency
+    indicates slower response times.
+- Throughput
+
+  - The volume of work a system can handle over a given time (e.g., requests per
+    second, tasks completed per minute).
   - Types of concurrency
 
     - Multithreading - Using multiple threads within one or more processes,
@@ -18,11 +33,23 @@
       time-sliced on a single core.
     - Asynchrony - A concurrency technique allowing tasks to proceed without
       blocking on slow operations. The thread (or threads) can do other work while
-      the system notifies them when I/O or external processes complete.
+      the system notifies them when I/O or external processes complete. YOU WILL
+      NEVER DECREASE LATENCY WITH ASYNCHRONY!
 
-- **Parallelism**
-  - Running multiple tasks or threads **simultaneously** across multiple CPU
-    cores, achieving true parallel execution.
+- Common Misconceptions
+  - Concurrency == Parallelism - FALSE!
+    Parallel tasks execute on separate CPU cores simultaneously while concurrent
+    tasks may time slice.
+  - Parallelizing tasks reduces latency - FALSE!
+    Technically, this is true in very specific scenarios. Amdahl's law indicates
+    that there is overhead associated with combining the results of computations.
+    Therefore, synchronous computation will always yield fewer processor cycles
+    and in some cases the join expense is greater than the clock time saved by
+    parallelism.
+  - Asynchronous tasks execute faster - FALSE!
+    The overhead associated with thread scheduling is non-zero, therefore,
+    synchronous tasks are ALWAYS faster as measured by a clock. The only advantage
+    to asynchrony is throughput.
 
 ---
 
