@@ -9,11 +9,8 @@ Follow Along:
 ## Agenda
 
 - [Preliminary Concepts](Preliminary-Concepts)
-  - Processes, Threads, and IO Requests
-  - Concurrency
-    - Asynchrony
-    - Multi-Threading
-      - Amdahl's law
+- [Concurrency](Concurrency)
+  - Asynchrony, Multi-Threading
 - Two Types of Load
   - IO Bound
   - CPU Bound
