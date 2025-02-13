@@ -12,7 +12,7 @@ Concept requite for understanding the rest of this presentation:
 
 ```mermaid
 ---
-title: Simplified I/O Request
+title: Simplified Blocking I/O Request
 ---
 flowchart LR
 
@@ -33,7 +33,6 @@ flowchart LR
     S --> D
     D --> W
     W --> R
-    R --> A
 ```
 
 ## Performance Concepts
@@ -42,3 +41,7 @@ flowchart LR
   complete.
 - **Throughput** - The volume of work a system can handle over a given time
   (e.g., requests per second, tasks completed per minute).
+- **I/O-Bound** - A workload primarily limited by waiting on IO Requests. The
+  bulk of the time the CPU remains idle waiting on data from the OS.
+- **CPU-Bound** - A workload primarily limited by processor speed. Tasks spend
+  most of their time performing computations.
