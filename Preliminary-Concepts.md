@@ -13,8 +13,10 @@ Concept requite for understanding the rest of this presentation:
   etc.).
 
 ```mermaid
+---
+title: Simplified I/O Request
+---
 flowchart LR
-    title Simplified I/O Request
 
     subgraph US[User Space]
         A[App calls read]
