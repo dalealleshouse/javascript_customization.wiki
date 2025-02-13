@@ -12,3 +12,4 @@
 ## Part 2
 
 - [Home](Part-2-Home)
+- [Preliminary Concepts](Preliminary-Concepts)

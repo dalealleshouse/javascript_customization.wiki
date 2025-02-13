@@ -1,6 +1,6 @@
 # Preliminary Concepts
 
-Concept requite for understanding the rest of this presentation:
+Concepts requite for understanding the rest of this presentation:
 
 ## OS Concepts
 
@@ -14,7 +14,12 @@ Concept requite for understanding the rest of this presentation:
 ---
 title: Simplified Blocking I/O Request
 ---
-flowchart LR
+flowchart TD
+    subgraph KS[Kernel Space]
+        B[Kernel receives I/O request]
+        D[Data arrives]
+        W[Kernel wakes thread]
+    end
 
     subgraph US[User Space]
         A[App make request]
@@ -22,11 +27,7 @@ flowchart LR
         R[App consumes data]
     end
 
-    subgraph KS[Kernel Space]
-        B[Kernel receives I/O request]
-        D[Data arrives]
-        W[Kernel wakes thread]
-    end
+
 
     A --> B
     B --> S
