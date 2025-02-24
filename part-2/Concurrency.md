@@ -71,7 +71,7 @@ exact same moment.
 
 - Parallelizing tasks reduces latency - SOMETIMES...
   - There is overhead associated with combining the results of computations.
-  - **synchronous computation will always yield fewer overall processor
+  - **Synchronous computation will always yield fewer overall processor
     cycles**.
   - In some scenarios, parallelism may yield a lower overall clock time.
 - Asynchronous tasks execute faster - FALSE!
