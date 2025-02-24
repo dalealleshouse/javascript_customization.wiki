@@ -90,9 +90,9 @@ exact same moment.
     blocking is manageable. Once the number of concurrent requests nears the
     thread pool limit (often around 50), extra requests must wait, making
     asynchronous I/O advantageous.
-  - With each user making one request every 10 seconds and each request taking 1
-    second, about 10% of users are active at any given moment. This means that
-    **500 users would generate roughly 50 concurrent requests**.
+    - With each user making one request every 10 seconds and each request taking
+      1 second, about 10% of users are active at any given moment. This means that
+      **500 users would generate roughly 50 concurrent requests**.
 
 ## Pop Quiz
 
