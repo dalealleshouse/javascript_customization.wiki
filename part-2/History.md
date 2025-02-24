@@ -37,11 +37,11 @@
     console.log("Promise:", result);
   });
 
-    > Breif Aside:
-    > Dale had a brief moment of fame when he wrote this code that fixed a
-    > major oversight in combining asynchronous and asynchronous code.
-    >
-    > <https://github.com/dalealleshouse/Dea.Utilities/blob/master/Dea.Utilities/Async/ExclusiveSynchronizationContext.cs>
+  > Breif Aside:
+  > Dale had a brief moment of fame when he wrote this code that fixed a major
+  > oversight in combining asynchronous and asynchronous code.
+  >
+  > <https://github.com/dalealleshouse/Dea.Utilities/blob/master/Dea.Utilities/Async/ExclusiveSynchronizationContext.cs>
   ```
 
 - **Async/Await**  
