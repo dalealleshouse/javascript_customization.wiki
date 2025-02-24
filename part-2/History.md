@@ -38,7 +38,7 @@
   });
   ```
 
-  > Breif Aside:
+  > Brief Aside:  
   > Dale had a brief moment of fame when he wrote this code that fixed a
   > major oversight in combining asynchronous and asynchronous code.
   >
