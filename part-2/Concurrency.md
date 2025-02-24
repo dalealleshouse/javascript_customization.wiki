@@ -15,16 +15,18 @@ exact same moment.
     > **Quick Aside**
     >
     > **Amdahl's Law**: The maximum speedup of a program is limited by the
-    > fraction that cannot be parallelized.
+    > serial fraction of the program.
     >
     > **Practical Implications:**
     >
-    > 1. Overheads—such as thread creation, synchronization, and combining
+    > 1. Overhead—such as thread creation, synchronization, and combining
     >    results—contribute to the serial portion of a program.
-    > 2. These overheads reduce the effective speedup achievable through
+    > 2. Said overhead reduces the effective speedup achievable through
     >    parallelism.
-    > 3. In some cases, the expense of coordinating and joining parallel tasks
-    >    is greater than the clock time saved by parallelism.
+    > 3. The expense of coordinating and joining parallel tasks can easily be
+    >    greater than the clock time saved by parallelism.
+    >
+    > Multithreading is not a silver bullet, use it with caution.
 
   - Asynchrony - Multiple tasks, one thread
 
