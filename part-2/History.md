@@ -36,13 +36,13 @@
   simulatePromise().then((result) => {
     console.log("Promise:", result);
   });
+  ```
 
   > Breif Aside:
-  > Dale had a brief moment of fame when he wrote this code that fixed a major
-  > oversight in combining asynchronous and asynchronous code.
+  > Dale had a brief moment of fame when he wrote this code that fixed a
+  > major oversight in combining asynchronous and asynchronous code.
   >
   > <https://github.com/dalealleshouse/Dea.Utilities/blob/master/Dea.Utilities/Async/ExclusiveSynchronizationContext.cs>
-  ```
 
 - **Async/Await**  
    Microsoft introduced the `async`/`await` keywords in C# 5.0 in 2012 to
