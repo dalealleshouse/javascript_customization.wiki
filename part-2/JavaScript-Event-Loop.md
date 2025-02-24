@@ -41,3 +41,7 @@ sequenceDiagram
         end
     end
 ```
+
+---
+
+[<-Back](JavaScript-Concurrency) [Next->]()
