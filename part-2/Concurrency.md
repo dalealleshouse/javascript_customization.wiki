@@ -67,115 +67,35 @@ exact same moment.
           E --> R
       ```
 
----
+## Common Misconceptions
 
-YOU WILL NEVER DECREASE LATENCY WITH ASYNCHRONY!
+- Parallelizing tasks reduces latency - SOMETIMES...
+  There is overhead associated with combining the results of computations.
+  Therefore, **synchronous computation will always yield fewer overall processor
+  cycles**. In some scenarios, parallelism may yield a lower overall clock time.
+- Asynchronous tasks execute faster - FALSE!
+  There is overhead associated with context switching, scheduling, and managing
+  callbacks; therefore, **synchronous tasks are ALWAYS faster as measured by a
+  clock**. **In a web server context, the only advantage to asynchrony is
+  throughput**.
 
-- Common Misconceptions
-  - Parallelizing tasks reduces latency - FALSE!
-    Technically, this is true in very specific scenarios. Amdahl's law indicates
-    that there is overhead associated with combining the results of computations.
-    Therefore, synchronous computation will always yield fewer processor cycles
-    and in some cases the join expense is greater than the clock time saved by
-    parallelism.
-  - Asynchronous tasks execute faster - FALSE!
-    The overhead associated with thread scheduling is non-zero, therefore,
-    synchronous tasks are ALWAYS faster as measured by a clock. The only advantage
-    to asynchrony is throughput.
+## Pop Quiz
 
-In **blocking** mode, the thread is paused until data arrives; in
-**non-blocking** mode, the call returns immediately if no data is ready, letting
-the thread continue other work.
+1. You're writing a web API application that primarily handles database and
+   network requests. What type of concurrency is most appropriate for this
+   scenario?
 
-- Blocking IO Call
+    <details>
+      <summary>Show Answer</summary>
+      Asynchrony - The web API workloads are I/O-bound. Using an asynchronous,
+      event-driven model avoids blocking threads while waiting for I/O
+      operations (e.g., database calls), which improves overall throughput.
+    </details>
 
-  1. System Call
+1. True or False - Asynchrony is the best way to reduce latency in a web API
+   application.
 
-     - Your user-space thread calls a function like read().
-     - The CPU switches from user mode to kernel mode, and the kernel begins
-       handling your request.
-
-  1. Kernel Prepares Request
-
-     - The kernel verifies arguments (e.g., file descriptors), sets up data
-       structures, and instructs the relevant device driver to start the I/O
-       operation if the data isn't already in a buffer.
-
-  1. Thread Goes to Sleep
-
-     - Because it’s a blocking call, the kernel suspends your thread, placing
-       it on a wait queue.
-     - This frees the CPU core to run other threads or processes while the I/O
-       operation is in progress.
-
-  1. I/O Completion & Wake-Up
-
-     - When the device driver or hardware signals that data is ready (often
-       via an interrupt), the kernel copies the data to your process’s buffer.
-     - The kernel then wakes up the suspended thread, marking it as ready to run
-       again.
-
-  1. Return to User Space
-     - The CPU switches your thread back from kernel mode to user mode, returning
-       from the read() call.
-     - Your thread now has the data and continues execution in user space.
-
-```mermaid
-flowchart TB
-    A[User Thread Calls read in User Mode] --> B((Switch to Kernel Mode))
-    B --> C{Is data ready?}
-    C -- Yes --> D[Copy data to user buffer]
-    C -- No --> E[Put user thread to sleep]
-    E --> F[Wait for I/O completion interrupt]
-    F --> D
-    D --> G((Return from read in User Mode))
-    G --> H[Thread continues execution]
-```
-
-- Non Blocking IO Call
-
-1. Immediate Return
-
-   - Your user-space thread calls read() (or another I/O function) on a file
-     descriptor flagged non-blocking.
-   - The kernel checks if data is immediately available.
-
-1. If Data Is Ready
-
-   - The kernel copies data to your process buffer (just like blocking I/O) and
-     returns the number of bytes read.
-   - Your thread never goes to sleep; it continues execution uninterrupted.
-
-1. If Data Is Not Ready
-
-   - Instead of putting your thread to sleep, the kernel immediately returns
-     with an error code (often EAGAIN or EWOULDBLOCK) indicating no data is
-     currently available.
-   - Your thread is free to do other work and will not block waiting for data.
-
-1. Waiting Externally (Often with select, poll, or epoll)
-
-   - If you truly need to know when data arrives, you typically use a
-     multiplexing call like poll/epoll (Linux) or select (POSIX).
-   - These calls can block or wait until the kernel notifies you that the file
-     descriptor is “ready,” at which point a non-blocking read() will succeed.
-
-1. No Thread Suspension
-
-   - Crucially, the OS doesn’t suspend your thread when data isn’t available
-     (unlike in blocking I/O). This means your code remains in control and can handle
-     other tasks or check other descriptors.
-
-```mermaid
-flowchart TB
-    A[Thread calls read\non a non-blocking FD] --> B((Kernel Mode))
-    B --> C{Data ready?}
-    C -- Yes --> D[Copy data to buffer,\nreturn bytes read]
-    C -- No --> E[Return EAGAIN/\nEWOULDBLOCK]
-    D --> F((User Mode: got data))
-    E --> F((User Mode: no data yet))
-    F --> G[Thread does other work\nor checks readiness\n-e.g., poll/epoll]
-    G --> H{OS signals\ndata arrival?}
-    H -- Yes --> A
-    H -- No --> G
-```
+    <details>
+      <summary>Show Answer</summary>
+      False - Asynchrony will increase throughput, but not latency.
+    </details>

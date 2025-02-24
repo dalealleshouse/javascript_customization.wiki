@@ -8,20 +8,24 @@ Follow Along:
 
 ## Agenda
 
-- [History](History)
 - [Preliminary Concepts](Preliminary-Concepts)
 - [Concurrency](Concurrency)
-- Performance Optimization
-  - Benchmarks
-  - Metrics
+
 - [JavaScript Event Loop](JavaScript-Event-Loop)
-  - Asynchrony optimized for IO Bound Loads
 - [Event Loop Demo](Event-Loop-Demo)
   - Implement an event loop on top of QuickJS
     - Create a `setTimeout` function
     - Process microtasks in the event loop
-  - Promises
-  - `async`/`await`
+- [History](History)
+
+## DISCLAIMER
+
+> **⚠️ Warning:**
+>
+> The concept of concurrency varies wildly across platforms, making it difficult
+> to provide definitive statements that apply universally. This presentation
+> offers a high-level overview and intentionally simplifies many complex
+> details. Numerous nuances and edge cases have been omitted for clarity.
 
 ## Backup
 
