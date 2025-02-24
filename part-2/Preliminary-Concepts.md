@@ -60,7 +60,7 @@ the request's Latency or Throughput?
 
 <details>
   <summary>Show Answer</summary>
-  Answer: Latency. </br>
+  Latency <br/>
   Latency measures the delay for a single operation or request to complete.
 </details>
 
