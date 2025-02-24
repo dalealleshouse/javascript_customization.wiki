@@ -49,7 +49,7 @@ flowchart TD
   most of their time performing computations.
   > **PRO TIP**:  
   > Never run CPU-Bound loads on a web server. Shuffle those off to dedicated
-  > server using a queue.
+  > servers using a queue.
 - **I/O-Bound** - A workload primarily limited by waiting on IO Requests. The
   bulk of the time the thread remains idle waiting on data from the OS.
 
