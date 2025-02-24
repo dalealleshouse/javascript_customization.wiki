@@ -47,7 +47,7 @@ flowchart TD
 
 - **CPU-Bound** - A workload primarily limited by processor speed. Tasks spend
   most of their time performing computations.
-  > **PRO TIP**
+  > **PRO TIP**:  
   > Never run CPU-Bound loads on a web server. Shuffle those off to dedicated
   > server using a queue.
 - **I/O-Bound** - A workload primarily limited by waiting on IO Requests. The
