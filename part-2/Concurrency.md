@@ -35,6 +35,7 @@ exact same moment.
     - Instead of the thread sleeping while waiting for I/O (or external
       operations) to complete, it continues executing other tasks and is notified
       when the I/O operation finishes.
+    - Suitable for IO-Bound workloads.
 
       ```mermaid
       ---
@@ -68,13 +69,9 @@ exact same moment.
 
 ---
 
-YOU WILL
-NEVER DECREASE LATENCY WITH ASYNCHRONY!
+YOU WILL NEVER DECREASE LATENCY WITH ASYNCHRONY!
 
 - Common Misconceptions
-  - Concurrency == Parallelism - FALSE!
-    Parallel tasks execute on separate CPU cores simultaneously while concurrent
-    tasks may time slice.
   - Parallelizing tasks reduces latency - FALSE!
     Technically, this is true in very specific scenarios. Amdahl's law indicates
     that there is overhead associated with combining the results of computations.
@@ -182,9 +179,3 @@ flowchart TB
     H -- Yes --> A
     H -- No --> G
 ```
-
-- Synchronous
-
-  - Execution in a strict step-by-step fashion, where each operation must finish
-    before the next begins. In a synchronous flow, the caller typically waits for
-    a function to return before moving on.
