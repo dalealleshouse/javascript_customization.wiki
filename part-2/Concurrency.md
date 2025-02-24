@@ -36,34 +36,35 @@ exact same moment.
       operations) to complete, it continues executing other tasks and is notified
       when the I/O operation finishes.
 
----
+      ```mermaid
+      ---
+      title: Simplified Non-Blocking I/O Request
+      ---
+      flowchart TD
+          subgraph KS[Kernel Space]
+              B[Kernel receives I/O request]
+              D{Data available?}
+              E[Return data]
+              F[Return EAGAIN]
+              G[Data arrives later]
+              H[OS signals readiness]
+          end
 
-## title: Simplified Non-Blocking I/O Request
+          subgraph US[User Space]
+              A[App makes non-blocking I/O request]
+              C[App continues execution]
+              R[App re-reads data and consumes it]
+          end
 
-flowchart TD
-subgraph KS[Kernel Space]
-B[Kernel receives I/O request]
-D{Data available?}
-E[Return data]
-F[Return EAGAIN]
-G[Data arrives later]
-H[OS signals readiness]
-end
-
-    subgraph US[User Space]
-        A[App makes non-blocking I/O request]
-        C[App continues execution]
-        R[App re-reads data and consumes it]
-    end
-
-    A --> B
-    B --> D
-    D -- Yes --> E
-    D -- No --> F
-    F --> C
-    G --> H
-    H --> R
-    E --> R
+          A --> B
+          B --> D
+          D -- Yes --> E
+          D -- No --> F
+          F --> C
+          G --> H
+          H --> R
+          E --> R
+      ```
 
 ---
 
