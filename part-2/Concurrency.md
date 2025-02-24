@@ -38,7 +38,7 @@ exact same moment.
 
       ```mermaid
       ---
-      title: Simplified Non-Blocking I/O Request
+      title: Simplified Non-Blocking I/O with Event Loop
       ---
       flowchart TD
           subgraph KS[Kernel Space]
@@ -47,22 +47,22 @@ exact same moment.
               E[Return data]
               F[Return EAGAIN]
               G[Data arrives later]
-              H[OS signals readiness]
+              H[OS signals FD ready]
           end
 
           subgraph US[User Space]
               A[App makes non-blocking I/O request]
-              C[App continues execution]
-              R[App re-reads data and consumes it]
+              P[Event Loop epoll/select]
+              R[App reads & consumes data]
           end
 
           A --> B
           B --> D
           D -- Yes --> E
           D -- No --> F
-          F --> C
-          G --> H
-          H --> R
+          F --> P
+          H --> P
+          P --> R
           E --> R
       ```
 
