@@ -71,13 +71,14 @@ exact same moment.
 
 - Parallelizing tasks reduces latency - SOMETIMES...
   - There is overhead associated with combining the results of computations.
-    Therefore, **synchronous computation will always yield fewer overall processor
-    cycles**. In some scenarios, parallelism may yield a lower overall clock time.
+  - **synchronous computation will always yield fewer overall processor
+    cycles**.
+  - In some scenarios, parallelism may yield a lower overall clock time.
 - Asynchronous tasks execute faster - FALSE!
   - There is overhead associated with context switching, scheduling, and managing
-    callbacks; therefore, **synchronous tasks are ALWAYS faster as measured by a
-    clock**. **In a web server context, the only advantage to asynchrony is
-    throughput**.
+    callbacks.
+  - **Synchronous tasks are ALWAYS faster as measured by a clock**.
+  - In a web server context, **the only advantage to asynchrony is throughput**.
 - Asynchrony provides the same benefits on all platforms – FALSE!
   - There are significant differences between single-threaded event loop
     environments (like Node.js or browsers) and multithreaded server environments
