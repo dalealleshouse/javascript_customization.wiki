@@ -1,23 +1,72 @@
 # Concurrency
 
-Handling multiple tasks in overlapping time periods, not necessarily at the
+Handling multiple tasks in overlapping time periods, _not necessarily_ at the
 exact same moment.
 
-- Synchronous
+- Types of concurrency
 
-  - Execution in a strict step-by-step fashion, where each operation must finish
-    before the next begins. In a synchronous flow, the caller typically waits for
-    a function to return before moving on.
+  - Multithreading - One task, multiple threads
 
-  - Types of concurrency
+    - Involves running tasks concurrently using multiple threads.
+    - Threads share the same memory and resources, allowing tasks to run in true
+      parallel on multicore systems, or to be time-sliced on a single core.
+    - Suitable for CPU-bound workloads where work is divisible.
 
-    - Multithreading - Using multiple threads within one or more processes,
-      allowing tasks to run in truly parallel on multicore systems or be
-      time-sliced on a single core.
-    - Asynchrony - A concurrency technique allowing tasks to proceed without
-      blocking on slow operations. The thread (or threads) can do other work while
-      the system notifies them when I/O or external processes complete. YOU WILL
-      NEVER DECREASE LATENCY WITH ASYNCHRONY!
+    > **Quick Aside**
+    >
+    > **Amdahl's Law**: The maximum speedup of a program is limited by the
+    > fraction that cannot be parallelized.
+    >
+    > **Practical Implications:**
+    >
+    > 1. Overheads—such as thread creation, synchronization, and combining
+    >    results—contribute to the serial portion of a program.
+    > 2. These overheads reduce the effective speedup achievable through
+    >    parallelism.
+    > 3. In some cases, the expense of coordinating and joining parallel tasks
+    >    is greater than the clock time saved by parallelism.
+
+  - Asynchrony - Multiple tasks, one thread
+
+    - Involves handling multiple tasks in a single thread by using non-blocking
+      I/O and an event loop.
+    - Instead of the thread sleeping while waiting for I/O (or external
+      operations) to complete, it continues executing other tasks and is notified
+      when the I/O operation finishes.
+
+---
+
+## title: Simplified Non-Blocking I/O Request
+
+flowchart TD
+subgraph KS[Kernel Space]
+B[Kernel receives I/O request]
+D{Data available?}
+E[Return data]
+F[Return EAGAIN]
+G[Data arrives later]
+H[OS signals readiness]
+end
+
+    subgraph US[User Space]
+        A[App makes non-blocking I/O request]
+        C[App continues execution]
+        R[App re-reads data and consumes it]
+    end
+
+    A --> B
+    B --> D
+    D -- Yes --> E
+    D -- No --> F
+    F --> C
+    G --> H
+    H --> R
+    E --> R
+
+---
+
+YOU WILL
+NEVER DECREASE LATENCY WITH ASYNCHRONY!
 
 - Common Misconceptions
   - Concurrency == Parallelism - FALSE!
@@ -33,8 +82,6 @@ exact same moment.
     The overhead associated with thread scheduling is non-zero, therefore,
     synchronous tasks are ALWAYS faster as measured by a clock. The only advantage
     to asynchrony is throughput.
-
----
 
 In **blocking** mode, the thread is paused until data arrives; in
 **non-blocking** mode, the call returns immediately if no data is ready, letting
@@ -132,3 +179,9 @@ flowchart TB
     H -- Yes --> A
     H -- No --> G
 ```
+
+- Synchronous
+
+  - Execution in a strict step-by-step fashion, where each operation must finish
+    before the next begins. In a synchronous flow, the caller typically waits for
+    a function to return before moving on.
