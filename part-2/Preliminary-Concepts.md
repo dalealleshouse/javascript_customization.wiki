@@ -2,9 +2,16 @@
 
 Concepts requite for understanding the rest of this presentation:
 
+## Performance Concepts
+
+- **Latency** - The time (delay) it takes for a single operation or request to
+  complete.
+- **Throughput** - The volume of work a system can handle over a given time
+  (e.g., requests per second, tasks completed per minute).
+
 ## OS Concepts
 
-- **Process** - An instance of a running program, isolated memory space.
+- **Process** - An instance of a running program, isolated virtual memory space.
 - **Thread** - Lightweight concurrency within a process, share memory, can run
   truly parallel.
 - **I/O Request** - A call for data from an external resource (disk, network,
@@ -42,10 +49,10 @@ flowchart TD
   complete.
 - **Throughput** - The volume of work a system can handle over a given time
   (e.g., requests per second, tasks completed per minute).
-- **I/O-Bound** - A workload primarily limited by waiting on IO Requests. The
-  bulk of the time the thread remains idle waiting on data from the OS.
 - **CPU-Bound** - A workload primarily limited by processor speed. Tasks spend
   most of their time performing computations.
+- **I/O-Bound** - A workload primarily limited by waiting on IO Requests. The
+  bulk of the time the thread remains idle waiting on data from the OS.
 
 ---
 

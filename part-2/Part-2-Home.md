@@ -8,7 +8,7 @@ Follow Along:
 
 ## Agenda
 
-- [Preliminary Concepts](Preliminary-Concepts)
+- [Preliminary Concepts](part-2/Preliminary-Concepts)
 - [Concurrency](Concurrency)
   - Asynchrony, Multi-Threading
 - Two Types of Load
