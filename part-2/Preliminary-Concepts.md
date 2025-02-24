@@ -95,4 +95,6 @@ flowchart TD
       CPU-bound
     </details>
 
+---
+
 [<-Back](Part-2-Home) [Next->](Concurrency)

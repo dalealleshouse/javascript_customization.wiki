@@ -12,5 +12,5 @@
 ## Part 2
 
 - [Home](Part-2-Home)
-- [History](History)
 - [Preliminary Concepts](Preliminary-Concepts)
+- [Concurrency](Concurrency)
