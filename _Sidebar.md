@@ -14,3 +14,4 @@
 - [Home](Part-2-Home)
 - [Preliminary Concepts](Preliminary-Concepts)
 - [Concurrency](Concurrency)
+- [JavaScript Concurrency](JavaScript-Concurrency)
