@@ -52,30 +52,21 @@ flowchart TD
 
 ## Pop Quiz
 
-### Question 1: Latency vs. Throughput
+1. A single HTTP GET request takes 250 milliseconds from start to finish. Is
+   this the request's Latency or Throughput?
 
-**Scenario:**  
-A single HTTP GET request takes 250 milliseconds from start to finish. Is this
-the request's Latency or Throughput?
+    <details>
+      <summary>Show Answer</summary>
+      Latency
+    </details>
 
-<details>
-  <summary>Show Answer</summary>
-  Latency <br/>
-  Latency measures the delay for a single operation or request to complete.
-</details>
+1. A web server is capable of processing 1,200 requests per minute. Is this the
+   servers Latency or Throughput?
 
----
-
-### Question 2: Latency vs. Throughput
-
-**Scenario:**  
-A web server is capable of processing 1,200 requests per minute.
-
-<details>
-  <summary>Show Answer</summary>
-  **Answer:** Throughput.  
-  *Explanation:* Throughput measures the volume of work (requests processed) over a given period of time.
-</details>
+    <details>
+      <summary>Show Answer</summary>
+      Throughput  
+    </details>
 
 ---
 
