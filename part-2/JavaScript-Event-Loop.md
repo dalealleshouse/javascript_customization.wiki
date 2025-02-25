@@ -2,6 +2,29 @@
 
 ```mermaid
 flowchart TD
+    %% Host Environment
+    subgraph Host_Env[Host Environment]
+      AP[External APIs]
+      MT[Macrotask Queue]
+      EL[Event Loop]
+    end
+
+    %% JavaScript Engine
+    subgraph JS_Engine[JavaScript Engine]
+      CS[Call Stack]
+      µT[Microtask Queue]
+    end
+
+    %% Flow between components
+    AP -->|Async operation completes| MT
+    EL -->|Selects next macro task| MT
+    MT -->|Pushes task into| CS
+    CS -->|Task executes - may schedule microtasks| µT
+    µT -->|All microtasks processed| EL
+```
+
+```mermaid
+flowchart TD
     subgraph "Host Environment"
       A[Event Loop]
       B[Macrotask Queue]
