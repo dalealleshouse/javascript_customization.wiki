@@ -9,9 +9,9 @@ Get the Code:
 ![QR Code](qr.png)
 
 - See `event_loop_demo` code
-  - Create a `setTimeout` function that mimics the browser's behavior
+  - Create a `setTimeout` function that mimics Node.js\Browser behavior
   - Process microtasks in the event loop
 
 ---
 
-[<-Back](What's-an-Engine%3F)
+[<-Back](JavaScript-Event-Loop)

@@ -1,4 +1,7 @@
-# History
+# Syntax
+
+JavaScript asynchronous operations can be confusing because of the way the
+syntax has evolved.
 
 - **Callbacks**  
   Historically, asynchronous programming in JavaScript was accomplished
@@ -40,7 +43,7 @@
 
   > Brief Aside:  
   > Dale had a brief moment of fame when he wrote this code that fixed a
-  > major oversight in combining asynchronous and asynchronous code.
+  > major oversight with combining synchronous and asynchronous code.
   >
   > <https://github.com/dalealleshouse/Dea.Utilities/blob/master/Dea.Utilities/Async/ExclusiveSynchronizationContext.cs>
 

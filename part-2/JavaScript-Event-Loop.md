@@ -42,31 +42,23 @@ flowchart TD
 
 ## Pop Quiz
 
-1. Where is the JavaScript event loop implemented?
+1. How many times does the event loop execute?
 
 > <details>
 >   <summary>Show Answer</summary>
->   The event loop is implemented by the **host environment** (e.g., browsers,
->   Node.js), not by the JavaScript engine itself.
+>    It's an infinite loop. If there are no tasks to push on the call stack, it
+>    simply loops around again.
 > </details>
-
-1. What does the macrotask queue hold?
-
-<details>
-  <summary>Show Answer</summary>
-  The macrotask queue holds tasks scheduled by the host environment such as timers, I/O events, and user interactions.
-</details>
-
-1. What happens after a macro task completes?
-
-<details>
-  <summary>Show Answer</summary>
-  Once a macro task finishes, the event loop processes **all pending microtasks** before moving on to the next macro task.
-</details>
 
 1. Why is the event loop crucial for non-blocking I/O in JavaScript?
 
-<details>
-  <summary>Show Answer</summary>
-  Because JavaScript executes user code on a single thread, the event loop allows asynchronous operations (like I/O) to be handled without blocking that thread—thus enabling the system to handle multiple tasks concurrently.
-</details>
+> <details>
+>   <summary>Show Answer</summary>
+>   Because JavaScript executes user code on a single thread, the event loop
+>   allows asynchronous operations (like I/O) to be handled without blocking that
+>   thread—thus enabling the system to handle multiple tasks concurrently.
+> </details>
+
+---
+
+[<-Back](JavaScript-Event-Loop) [Next->](Event-Loop-Demo)
