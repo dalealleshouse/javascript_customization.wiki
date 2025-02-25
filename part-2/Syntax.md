@@ -41,16 +41,16 @@ syntax has evolved.
   });
   ```
 
+- **Async/Await**  
+   Microsoft introduced the `async`/`await` keywords in C# 5.0 in 2012 to
+  simplify asynchronous programming. This syntax was later adopted into ECMAScript
+  in 2017 (ES8), providing a more linear and readable way to work with promises.
+
   > Brief Aside:  
   > Dale had a brief moment of fame when he wrote this code that fixed a
   > major oversight with combining synchronous and asynchronous code.
   >
   > <https://github.com/dalealleshouse/Dea.Utilities/blob/master/Dea.Utilities/Async/ExclusiveSynchronizationContext.cs>
-
-- **Async/Await**  
-   Microsoft introduced the `async`/`await` keywords in C# 5.0 in 2012 to
-  simplify asynchronous programming. This syntax was later adopted into ECMAScript
-  in 2017 (ES8), providing a more linear and readable way to work with promises.
 
   ```typescript
   async function simulateAsync() {
