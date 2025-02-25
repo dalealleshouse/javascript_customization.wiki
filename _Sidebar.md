@@ -15,4 +15,6 @@
 - [Preliminary Concepts](Preliminary-Concepts)
 - [Concurrency](Concurrency)
 - [JavaScript Concurrency](JavaScript-Concurrency)
+- [Syntax](Syntax)
 - [JavaScript Event Loop](JavaScript-Event-Loop)
+- [Event Loop Demo](Event-Loop-Demo)
