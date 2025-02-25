@@ -1,3 +1,26 @@
+# JavaScript Event Loop
+
+```mermaid
+flowchart TD
+    subgraph "Host Environment"
+      A[Event Loop]
+      B[Macrotask Queue]
+      C[External APIs]
+    end
+
+    subgraph "JavaScript Engine"
+      D[Call Stack]
+      E[Microtask Queue]
+    end
+
+    C -->|Async ops complete| B
+    A -->|Selects next task| B
+    A -->|Pushes task onto| D
+    D -->|Task completes| E
+    E -->|All microtasks processed| A
+
+```
+
 ```mermaid
 flowchart TB
     subgraph EVENT_LOOP[Event Loop Cycle]
