@@ -61,4 +61,4 @@ flowchart TD
 
 ---
 
-[<-Back](JavaScript-Event-Loop) [Next->](Event-Loop-Demo)
+[<-Back](Syntax) [Next->](Event-Loop-Demo)
