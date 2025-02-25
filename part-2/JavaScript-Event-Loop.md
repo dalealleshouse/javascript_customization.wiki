@@ -17,6 +17,30 @@ flowchart TD
 
     %% Flow between components
     AP -->|Async operation completes| MT
+    EL -->|Push macrotask until empty| CS
+    EL -->|Push microtask until empty| CS
+    MT --> EL
+    CS -->|Task executes - may schedule micro| µT
+
+```
+
+```mermaid
+flowchart TD
+    %% Host Environment
+    subgraph Host_Env[Host Environment]
+      AP[External APIs]
+      MT[Macrotask Queue]
+      EL[Event Loop]
+    end
+
+    %% JavaScript Engine
+    subgraph JS_Engine[JavaScript Engine]
+      CS[Call Stack]
+      µT[Microtask Queue]
+    end
+
+    %% Flow between components
+    AP -->|Async operation completes| MT
     EL -->|Selects next macro task| MT
     MT -->|Pushes task into| CS
     CS -->|Task executes - may schedule microtasks| µT
