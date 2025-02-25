@@ -66,3 +66,7 @@ syntax has evolved.
 
 > NOTE:  
 > All of these do the exact same thing, all deviations are purely syntactical.
+
+---
+
+[<-Back](JavaScript-Concurrency) [Next->](JavaScript-Event-Loop)
