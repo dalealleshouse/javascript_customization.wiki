@@ -79,6 +79,7 @@ exact same moment.
     callbacks.
   - **Synchronous tasks are ALWAYS faster as measured by a clock**.
   - In a web server context, **the only advantage to asynchrony is throughput**.
+  - In a UI context, the advantage is keeping the UI responsive.
 - Asynchrony provides the same benefits on all platforms – FALSE!
   - There are significant differences between single-threaded event loop
     environments (like Node.js or browsers) and multithreaded server environments
