@@ -75,8 +75,9 @@ exact same moment.
 ## Bonus Content
 
 If time allows...
-[Amdahl's Law](Amdahls-Law)
-[Common Misconceptions](Common-Misconceptions)
+
+- [Amdahl's Law](Amdahls-Law)
+- [Common Misconceptions](Common-Misconceptions)
 
 ---
 
