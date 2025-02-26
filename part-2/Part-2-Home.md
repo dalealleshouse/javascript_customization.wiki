@@ -11,8 +11,8 @@ Follow Along:
 - [Preliminary Concepts](Preliminary-Concepts)
 - [Concurrency](Concurrency)
 - [JavaScript Concurrency](JavaScript-Concurrency)
-- [Syntax](Syntax)
 - [JavaScript Event Loop](JavaScript-Event-Loop)
+- [Syntax](Syntax)
 - [Event Loop Demo](Event-Loop-Demo)
   - Implement an event loop on top of QuickJS
     - Create a `setTimeout` function
