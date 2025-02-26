@@ -27,10 +27,6 @@ Follow Along:
 > offers a high-level overview and intentionally avoids minutiae. Numerous
 > nuances and edge cases have been omitted for clarity.
 
-## Backup
-
-- [IO Request](IO-Request)
-
 ---
 
 [Next->](Preliminary-Concepts)

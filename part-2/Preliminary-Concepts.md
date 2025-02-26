@@ -95,6 +95,10 @@ flowchart TD
       CPU-bound
     </details>
 
+## Bonus Content
+
+- [IO Request Deep Dive](IO-Request)
+
 ---
 
 [<-Back](Part-2-Home) [Next->](Concurrency)
