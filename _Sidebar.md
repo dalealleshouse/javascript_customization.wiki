@@ -11,7 +11,7 @@
 
 ## Part 2
 
-- [Home](Part-2-Home)
+- [Home](part-2/Part-2-Home)
 - [Preliminary Concepts](Preliminary-Concepts)
 - [Concurrency](Concurrency)
 - [JavaScript Concurrency](JavaScript-Concurrency)
