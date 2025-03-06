@@ -12,9 +12,9 @@
 ## Part 2
 
 - [Home](part-2/Part-2-Home)
-- [Preliminary Concepts](part-2/Preliminary-Concepts)
-- [Concurrency](part-2/Concurrency)
-- [JavaScript Concurrency](part-2/JavaScript-Concurrency)
-- [JavaScript Event Loop](part-2/JavaScript-Event-Loop)
-- [Syntax](part-2/Syntax)
-- [Event Loop Demo](part-2/Event-Loop-Demo)
+- [Preliminary Concepts](Preliminary-Concepts)
+- [Concurrency](Concurrency)
+- [JavaScript Concurrency](JavaScript-Concurrency)
+- [JavaScript Event Loop](JavaScript-Event-Loop)
+- [Syntax](Syntax)
+- [Event Loop Demo](Event-Loop-Demo)

@@ -101,4 +101,4 @@ flowchart TD
 
 ---
 
-[<-Back](part-2/Part-2-Home) [Next->](part-2/Concurrency)
+[<-Back](Part-2-Home) [Next->](Concurrency)

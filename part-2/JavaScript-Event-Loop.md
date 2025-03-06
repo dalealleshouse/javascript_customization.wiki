@@ -61,4 +61,4 @@ flowchart TD
 
 ---
 
-[<-Back](part-2/JavaScript-Concurrency) [Next->](part-2/Syntax)
+[<-Back](JavaScript-Concurrency) [Next->](Syntax)

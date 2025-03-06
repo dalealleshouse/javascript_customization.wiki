@@ -74,9 +74,9 @@ exact same moment.
 
 ## Bonus Content
 
-- [Amdahl's Law](part-2/Amdahls-Law)
-- [Common Misconceptions](part-2/Common-Misconceptions)
+- [Amdahl's Law](Amdahls-Law)
+- [Common Misconceptions](Common-Misconceptions)
 
 ---
 
-[<-Back](part-2/Preliminary-Concepts) [Next->](part-2/JavaScript-Concurrency)
+[<-Back](Preliminary-Concepts) [Next->](JavaScript-Concurrency)

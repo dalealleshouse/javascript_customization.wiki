@@ -29,4 +29,4 @@ Follow Along:
 
 ---
 
-[Next->](part-2/Preliminary-Concepts)
+[Next->](Preliminary-Concepts)

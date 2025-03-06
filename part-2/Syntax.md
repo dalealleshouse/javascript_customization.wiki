@@ -69,4 +69,4 @@ syntax has evolved.
 
 ---
 
-[<-Back](part-2/JavaScript-Event-Loop) [Next->](part-2/Event-Loop-Demo)
+[<-Back](JavaScript-Event-Loop) [Next->](Event-Loop-Demo)
