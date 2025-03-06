@@ -97,7 +97,7 @@ flowchart TD
 
 ## Bonus Content
 
-- [IO Request Deep Dive](part-2/IO-Request)
+- [IO Request Deep Dive](IO-Request)
 
 ---
 
