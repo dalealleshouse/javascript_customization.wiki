@@ -25,4 +25,4 @@
 
 ---
 
-[<-Back](Concurrency) [Next->](JavaScript-Event-Loop)
+[<-Back](part-2/Concurrency) [Next->](part-2/JavaScript-Event-Loop)

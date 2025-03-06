@@ -14,4 +14,4 @@ Get the Code:
 
 ---
 
-[<-Back](Syntax)
+[<-Back](part-2/Syntax)
